@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice Standard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <div class="display">
+                <div class="previous-operand"></div>
+                <div class="current-operand">0</div>
+            </div>
+            <div class="buttons">
+                <button class="btn col-span-2 reset" id="btn-clear">C</button>
+                <button class="btn operator" id="btn-divide">/</button>
+                <button class="btn operator" id="btn-multiply">*</button>
+
+                <button class="btn number" id="btn-7">7</button>
+                <button class="btn number" id="btn-8">8</button>
+                <button class="btn number" id="btn-9">9</button>
+                <button class="btn operator" id="btn-subtract">-</button>
+
+                <button class="btn number" id="btn-4">4</button>
+                <button class="btn number" id="btn-5">5</button>
+                <button class="btn number" id="btn-6">6</button>
+                <button class="btn operator" id="btn-add">+</button>
+
+                <button class="btn number" id="btn-1">1</button>
+                <button class="btn number" id="btn-2">2</button>
+                <button class="btn number" id="btn-3">3</button>
+                <button class="btn equal col-span-1 row-span-2" id="btn-equals">=</button>
+
+                <button class="btn number col-span-2" id="btn-0">0</button>
+                <button class="btn number" id="btn-decimal">.</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

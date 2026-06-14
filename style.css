@@ -1,0 +1,125 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    color: #f8fafc;
+}
+
+.calculator-container {
+    width: 100%;
+    max-width: 380px;
+    padding: 20px;
+}
+
+.calculator {
+    background: rgba(30, 41, 59, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 24px;
+    padding: 24px;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.2);
+}
+
+.display {
+    background-color: #0f172a;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 24px;
+    text-align: right;
+    word-wrap: break-word;
+    word-break: break-all;
+    min-height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.6);
+}
+
+.previous-operand {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    min-height: 1.5rem;
+}
+
+.current-operand {
+    color: #f8fafc;
+    font-size: 2.2rem;
+    font-weight: 500;
+    margin-top: 8px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    border-radius: 14px;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: #f8fafc;
+    background-color: #334155;
+    padding: 18px 0;
+    cursor: pointer;
+    transition: all 0.15s ease-in-out;
+    user-select: none;
+    outline: none;
+}
+
+.btn:hover {
+    background-color: #475569;
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.operator {
+    background-color: #3b82f6;
+    color: #ffffff;
+}
+
+.operator:hover {
+    background-color: #60a5fa;
+}
+
+.equal {
+    background-color: #10b981;
+    color: #ffffff;
+}
+
+.equal:hover {
+    background-color: #34d399;
+}
+
+.reset {
+    background-color: #ef4444;
+    color: #ffffff;
+}
+
+.reset:hover {
+    background-color: #f87171;
+}
+
+.col-span-2 {
+    grid-column: span 2;
+}
+
+.row-span-2 {
+    grid-row: span 2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
